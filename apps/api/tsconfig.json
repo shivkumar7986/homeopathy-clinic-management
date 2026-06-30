@@ -1,0 +1,30 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "types": [
+      "node"
+    ],
+    "noPropertyAccessFromIndexSignature": false
+  },
+  "include": [
+    "src"
+  ],
+  "exclude": [
+    "src/scripts",
+    "src/scratch",
+    "src/scratch-*.ts"
+  ],
+  "references": [
+    {
+      "path": "../../packages/types"
+    },
+    {
+      "path": "../../packages/database"
+    },
+    {
+      "path": "../../packages/validation"
+    }
+  ]
+}

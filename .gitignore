@@ -1,0 +1,146 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build & Cache
+dist/
+**/dist/
+.next/
+**/.next/
+out/
+**/out/
+.turbo/
+**/.turbo/
+.vercel/
+**/.vercel/
+.cache/
+**/.cache/
+.tsbuildinfo
+*.tsbuildinfo
+.parcel-cache/
+.contentlayer/
+coverage/
+**/coverage/
+.nyc_output/
+.eslintcache
+.stylelintcache
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.local
+
+# System & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*.ours
+*.theirs
+
+# Drizzle (Metadata)
+drizzle/
+!packages/database/src/migrations/
+
+# Local Scratch & Legacy
+MMC-javascript/
+MMC-javascript 2/
+mmc-javascript/
+whatsway-main 2/
+scratch/
+memory/
+!memory/
+server_log.txt
+api_debug.log
+tmp/
+temp/
+managemyclicnicnew/
+whatsway-main 2/
+# apps/api/uploads/
+
+# Testing & Artifacts
+test_auth.js
+test_hash.js
+test-results/
+playwright-report/
+blob-report/
+test_*.js
+test_*.ts
+test.js
+test.ts
+debug_*.ts
+debug-*.ts
+check_*.ts
+verify_*.ts
+*.ours
+*.theirs
+
+# Cloud credentials — NEVER commit
+google-stt-credentials.json
+**/google-stt-credentials.json
+*-credentials.json
+service-account*.json
+
+# Local dev logs
+ts_errors.txt
+**/ts_errors.txt
+.turbo/
+# Build Artifacts
+*.cjs
+!*.config.cjs
+!*.config.js
+!*rc.js
+!*rc.cjs
+
+# AI Assistant & Tooling
+.gemini/
+.antigravity/
+antigravity.log
+
+# ML training pipeline (local artifacts only — code is tracked)
+ml-pipeline/output/
+ml-pipeline/state/
+ml-pipeline/.venv/
+ml-pipeline/__pycache__/
+ml-pipeline/**/__pycache__/
+
+# One-off Scripts & Recovery Files
+check-*.ts
+verify-*.ts
+debug-*.ts
+main_*.ts
+main_*.tsx
+temp_*.ts
+temp_*.tsx
+scratch*.ts
+test-*.js
+test-*.ts
+test_*.js
+test_*.ts
+tsc_output*.txt
+vars.txt
+.token
+drop_schemas.sql
+fix-migration.js
+check-db.mjs
+
+packages/database/local.db
+
+
